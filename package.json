@@ -1,6 +1,6 @@
 {
   "name": "@dmytromykhailiuk/message-queue",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "In-memory message queue with FIFO ordering, message groups, deduplication, retries, processing timeouts and delayed delivery — SQS-flavoured semantics for the browser and Node.",
   "type": "module",
   "sideEffects": false,
@@ -71,5 +71,5 @@
   "bugs": {
     "url": "https://github.com/dmytromykhailiuk/message-queue/issues"
   },
-  "homepage": "https://github.com/dmytromykhailiuk/message-queue#readme"
+  "homepage": "https://dmytromykhailiuk.github.io/message-queue/"
 }
